@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "PCB2.1.kicad_pro",
-  "current": "2026-12-18_0023",
+  "current": "2026-12-18_0101",
   "runs": {
     "2026-12-15_2223": {
       "source_hashes": {
@@ -46,9 +46,39 @@
     "2026-12-18_0023": {
       "source_hashes": {
         "PCB2.1.kicad_sch": "sha256:f2cb6ab31ba1fcd1c46e94a4da54494ae8cf1fb66998103879f3d8ccc3a12233",
-        "PCB2.1.kicad_pcb": "sha256:44b8ab440f706c1e538f334aa3c3074e11779c33f57f47af24784686395fe694",
-        "schematic.json": "sha256:212b86cbe7673fefb8ba5e0c18a865a60a0ab480c1cc9422a9da68861adec2b2",
-        "pcb.json": "sha256:2fb3e187b47ab9d8ee069171601fe2ccc324bc57230429cf85ab44d83ee68408"
+        "PCB2.1.kicad_pcb": "sha256:44b8ab440f706c1e538f334aa3c3074e11779c33f57f47af24784686395fe694"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json"
+      },
+      "scripts": {
+        "schematic": "analyze_schematic.py PCB2.1.kicad_sch"
+      },
+      "generated": "2026-12-18T00:33:57-05:00",
+      "pinned": false
+    },
+    "2026-12-18_0034": {
+      "source_hashes": {
+        "PCB2.1.kicad_sch": "sha256:f0b992bcef12e7b16810be0ead179632f87d46933f739e3d1175554c1c95ec16",
+        "PCB2.1.kicad_pcb": "sha256:136eee4700b7115364a2e56a96e6e07b2b7e763db65783e4414c920676b18f37"
+      },
+      "outputs": {
+        "schematic": "schematic.json",
+        "pcb": "pcb.json"
+      },
+      "scripts": {
+        "pcb": "analyze_pcb.py PCB2.1.kicad_pcb"
+      },
+      "generated": "2026-12-18T01:00:58-05:00",
+      "pinned": false
+    },
+    "2026-12-18_0101": {
+      "source_hashes": {
+        "PCB2.1.kicad_sch": "sha256:f0b992bcef12e7b16810be0ead179632f87d46933f739e3d1175554c1c95ec16",
+        "PCB2.1.kicad_pcb": "sha256:b52d106a3457eff3fc0063d75b830e1e3273818ac86d737654a84554e0467d38",
+        "schematic.json": "sha256:984596a4e6b1f161dee5bcdec9082f7a7b42324deda6ecd52f8d8c32c6ecb906",
+        "pcb.json": "sha256:73669c30c0da5286b46b7397bd9d638537e541ec51e6c6ca7b208e2d188a3a24"
       },
       "outputs": {
         "schematic": "schematic.json",
@@ -58,9 +88,9 @@
         "thermal": "thermal.json"
       },
       "scripts": {
-        "schematic": "analyze_schematic.py PCB2.1.kicad_sch"
+        "pcb": "analyze_pcb.py PCB2.1.kicad_pcb"
       },
-      "generated": "2026-12-18T00:23:39-05:00",
+      "generated": "2026-12-18T01:01:14-05:00",
       "pinned": false
     }
   }
